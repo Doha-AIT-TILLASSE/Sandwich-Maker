@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Sandwich Maker</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <h1>Make your sandwich</h1>
+    </header>
+
+    <main>
+        <aside id="ingredients">
+    <h2>Ingrédients</h2>
+
+    <ul class="liste">
+        <li>
+            <button class="ingredient" type="button">
+                <img src="images/breadpixel2.png" alt="">
+                <span>Pain du bas</span>
+            </button>
+        </li>
+
+        <li>
+            <button class="ingredient" type="button">
+                <img src="images/steakpixel.webp" alt="">
+                <span>Steak</span>
+            </button>
+        </li>
+
+        <li>
+            <button class="ingredient" type="button">
+                <img src="images/cheesepixel2.png" alt="">
+                <span>Fromage</span>
+            </button>
+        </li>
+
+        <li>
+            <button class="ingredient" type="button">
+                <img src="images/lettucepixel2.png" alt="">
+                <span>Salade</span>
+            </button>
+        </li>
+
+        <li>
+            <button class="ingredient" type="button">
+                <img src="images/tomatopixel2.png" alt="">
+                <span>Tomate</span>
+            </button>
+        </li>
+
+        <li>
+            <button class="ingredient" type="button">
+                <img src="images/breadpixel2.png" alt="">
+                <span>Pain du haut</span>
+            </button>
+        </li>
+    </ul>
+</aside>
+
+    <<section id="zone-sandwich">
+        <h2>Ton sandwich</h2>
+
+        <ol id="pile"></ol>
+
+        <button id="retirer" type="button">Retirer le dernier</button>
+        <button id="vider" type="button">Tout effacer</button>
+    </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
