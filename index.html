@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 <head>
     <meta charset="UTF-8">
     <title>Sandwich Maker</title>
@@ -13,62 +13,120 @@
 
     <main>
         <aside id="ingredients">
-    <h2>Ingrédients</h2>
+            <h2>Ingrédients</h2>
 
-    <ul class="liste">
-        <li>
-            <button class="ingredient" type="button">
-                <img src="images/breadpixel2.png" alt="">
-                <span>Pain du bas</span>
-            </button>
+            <ul class="liste">
+        <li class="ingredient" data-id="pain-bas" data-largeur="420">
+            <img src="images/bread.png" alt="">
+            <span class="nom">Pain du bas</span>
+            <span class="commandes">
+                <button class="moins" type="button" aria-label="Retirer : Pain du bas">−</button>
+                <span class="compteur">0</span>
+                <button class="plus" type="button" aria-label="Ajouter : Pain du bas">+</button>
+            </span>
         </li>
 
-        <li>
-            <button class="ingredient" type="button">
-                <img src="images/steakpixel.webp" alt="">
-                <span>Steak</span>
-            </button>
+        <li class="ingredient" data-id="steak" data-largeur="400">
+            <img src="images/steak.png" alt="">
+            <span class="nom">Steak</span>
+            <span class="commandes">
+                <button class="moins" type="button" aria-label="Retirer : Steak">−</button>
+                <span class="compteur">0</span>
+                <button class="plus" type="button" aria-label="Ajouter : Steak">+</button>
+            </span>
         </li>
 
-        <li>
-            <button class="ingredient" type="button">
-                <img src="images/cheesepixel2.png" alt="">
-                <span>Fromage</span>
-            </button>
+        <li class="ingredient" data-id="poulet" data-largeur="400">
+            <img src="images/bird.png" alt="">
+            <span class="nom">Poulet</span>
+            <span class="commandes">
+                <button class="moins" type="button" aria-label="Retirer : Poulet">−</button>
+                <span class="compteur">0</span>
+                <button class="plus" type="button" aria-label="Ajouter : Poulet">+</button>
+            </span>
         </li>
 
-        <li>
-            <button class="ingredient" type="button">
-                <img src="images/lettucepixel2.png" alt="">
-                <span>Salade</span>
-            </button>
+        <li class="ingredient" data-id="oeufs" data-largeur="400">
+            <img src="images/eggs.png" alt="">
+            <span class="nom">Œufs</span>
+            <span class="commandes">
+                <button class="moins" type="button" aria-label="Retirer : Œufs">−</button>
+                <span class="compteur">0</span>
+                <button class="plus" type="button" aria-label="Ajouter : Œufs">+</button>
+            </span>
         </li>
 
-        <li>
-            <button class="ingredient" type="button">
-                <img src="images/tomatopixel2.png" alt="">
-                <span>Tomate</span>
-            </button>
+        <li class="ingredient" data-id="cornichons" data-largeur="380">
+            <img src="images/pickles.png" alt="">
+            <span class="nom">Cornichons</span>
+            <span class="commandes">
+                <button class="moins" type="button" aria-label="Retirer : Cornichons">−</button>
+                <span class="compteur">0</span>
+                <button class="plus" type="button" aria-label="Ajouter : Cornichons">+</button>
+            </span>
         </li>
 
-        <li>
-            <button class="ingredient" type="button">
-                <img src="images/breadpixel2.png" alt="">
-                <span>Pain du haut</span>
-            </button>
+        <li class="ingredient" data-id="oignon" data-largeur="380">
+            <img src="images/onion.png" alt="">
+            <span class="nom">Oignon</span>
+            <span class="commandes">
+                <button class="moins" type="button" aria-label="Retirer : Oignon">−</button>
+                <span class="compteur">0</span>
+                <button class="plus" type="button" aria-label="Ajouter : Oignon">+</button>
+            </span>
         </li>
-    </ul>
-</aside>
 
-    <<section id="zone-sandwich">
-        <h2>Ton sandwich</h2>
+        <li class="ingredient" data-id="tomate" data-largeur="400">
+            <img src="images/tomato.png" alt="">
+            <span class="nom">Tomate</span>
+            <span class="commandes">
+                <button class="moins" type="button" aria-label="Retirer : Tomate">−</button>
+                <span class="compteur">0</span>
+                <button class="plus" type="button" aria-label="Ajouter : Tomate">+</button>
+            </span>
+        </li>
 
-        <ol id="pile"></ol>
+        <li class="ingredient" data-id="salade" data-largeur="450">
+            <img src="images/lettuce.png" alt="">
+            <span class="nom">Salade</span>
+            <span class="commandes">
+                <button class="moins" type="button" aria-label="Retirer : Salade">−</button>
+                <span class="compteur">0</span>
+                <button class="plus" type="button" aria-label="Ajouter : Salade">+</button>
+            </span>
+        </li>
 
-        <button id="retirer" type="button">Retirer le dernier</button>
-        <button id="vider" type="button">Tout effacer</button>
-    </section>
+        <li class="ingredient" data-id="larmes" data-largeur="360">
+            <img src="images/tears.png" alt="">
+            <span class="nom">Larmes</span>
+            <span class="commandes">
+                <button class="moins" type="button" aria-label="Retirer : Larmes">−</button>
+                <span class="compteur">0</span>
+                <button class="plus" type="button" aria-label="Ajouter : Larmes">+</button>
+            </span>
+        </li>
+
+        <li class="ingredient" data-id="pain-haut" data-largeur="420">
+            <img src="images/bread.png" alt="">
+            <span class="nom">Pain du haut</span>
+            <span class="commandes">
+                <button class="moins" type="button" aria-label="Retirer : Pain du haut">−</button>
+                <span class="compteur">0</span>
+                <button class="plus" type="button" aria-label="Ajouter : Pain du haut">+</button>
+            </span>
+        </li>
+            </ul>
+        </aside>
+
+        <section id="zone-sandwich">
+            <h2>Ton sandwich</h2>
+
+            <ol id="pile"></ol>
+
+            <button id="vider" type="button">Tout effacer</button>
+        </section>
     </main>
+
     <script src="script.js"></script>
 </body>
 </html>
